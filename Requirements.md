@@ -8,7 +8,7 @@ _User of the website_ - everyone who visits the website<br/>
 
 # Initial requirements
 
-### _Bogomil:_ 
+## _Bogomil:_ 
 
 #### 1. As an international agent*, I want to download a brochure* from the web page, so that I can show it to prospective students for HZ University.<br/>
 GIVEN: The international agent is on the content page<br/>
@@ -32,7 +32,7 @@ WHEN: There is an error in uploading<br/>
 THEN: New window is shown that says what is wrong<br/> 
 
 
-### _Axel:_ 
+## _Axel:_ 
 
 #### 4. As a user of the website*, I want to change the language from English to Dutch(or the other way around), so that to understand the information on the website 
 GIVEN: I am on the website<br/>
@@ -48,7 +48,7 @@ THEN: The HZ Marketing worker is logged in as an administrator<br/>
 WHEN: There is an error in the logging in<br/>
 THEN: A message with the error is shown<br/>
 
-### 6. As an international agent*, I want to log in as an international agent, so that I have special rights to download brochures*. 
+#### 6. As an international agent*, I want to log in as an international agent, so that I have special rights to download brochures*. 
 GIVEN: The international agent is on the log in page<br/>
 WHEN: The international agent fills his/her email and password<br/>
 THEN: The international agent logged in as an international agent<br/>
@@ -56,7 +56,7 @@ WHEN: There is an error in the logging in<br/>
 THEN: A message with the error is shown<br/>
  
 
-### _Andrew:_ 
+## _Andrew:_ 
 
 #### 7. As a user of the website*, I want the website to have the color scheme of other HZ websites, so that the website is part of the HZ ecosystem. 
 GIVEN: The user of the website is on the website<br/>
@@ -82,7 +82,7 @@ WHEN: The user of the website uses a tablet<br/>
 THEN: The user of the website can read and access every element of the website<br/> 
 
 
-### _Melvin:_ 
+## _Melvin:_ 
 
 #### 10. As a student in a foreign country, I want to be able to download brochures and other files from the website, so that I can get information on if I want to join HZ. 
 GIVEN: The student is on the website<br/>
@@ -106,7 +106,7 @@ WHEN: There is confusion in the naming of the categories in the navbar<br/>
 THEN: The user cannot find easily the information that he/she wants<br/>
 
 
-### _Aadya:_
+## _Aadya:_
 
 #### 13. As a user of the website*, I want to be able to search and filter among the amazing posters the website can offer, so that I can find more relevant posters to my case/liking. 
 GIVEN: The person is looking at all the items<br/>
@@ -130,7 +130,7 @@ WHEN: The International Agent can see only out of date news<br/>
 THEN: The International Agent sends report about no updating the news section<br/> 
 
 
-### _Jonah:_ 
+## _Jonah:_ 
 
 #### 16. As a user of the website*, I want to be able to contact the HZ Agencies Department, so I can ask questions about the site and its content. 
 GIVEN: The user is on the contact page of the website<br/> 
