@@ -16,11 +16,11 @@ International agents are representatives of HZ University of Applied Sciences ab
 
 
 Below is a diagram describing the context of the system, followed by the use case diagrams detailing the different actions defined in the system context:  
-[System context diagram](SystemContext.png "System Context")
 
-![System context diagram 1](https://i.ibb.co/gdfvpfR/System-context-diagram.png)
-![Use case diagrams](https://i.ibb.co/4JXfgjN/System-context-diagram-1.png)
+![System context diagram](SystemContext.png)
+![Use case diagram](UseCase.png)
+
 
 Furthermore, business processes are also part of the system context. In our case we found only one business process interacting with the system. Below is the IST diagram of this business process.
 
-![Business plan](https://i.ibb.co/vhM7vcK/Business-plan.png)
+![Business plan](BusinessPlan.png)
