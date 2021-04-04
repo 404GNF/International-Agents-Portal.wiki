@@ -16,8 +16,7 @@ International agents are representatives of HZ University of Applied Sciences ab
 
 
 Below is a diagram describing the context of the system, followed by the use case diagrams detailing the different actions defined in the system context:  
-![System context diagram](https://user-images.githubusercontent.com/70519900/113516820-af08b980-957c-11eb-9176-2a5dd1329b93.png)
-![System context diagram (1)](https://user-images.githubusercontent.com/70519900/113516825-b62fc780-957c-11eb-8100-1f145657fe4d.png)
+[System context diagram](SystemContext.png "System Context")
 
 ![System context diagram 1](https://i.ibb.co/gdfvpfR/System-context-diagram.png)
 ![Use case diagrams](https://i.ibb.co/4JXfgjN/System-context-diagram-1.png)
