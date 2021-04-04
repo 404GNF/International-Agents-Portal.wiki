@@ -1,40 +1,38 @@
-Word list: 
-Brochure - an informative document containing pictures and information about HZ University 
-HZ Marketing worker - someone who has the rights to manage the information on the website 
-International agent - someone who has the rights to distribute information about HZ University 
-User of the website - everyone who visits the website 
+## Word list: 
+_Brochure_ - an informative document containing pictures and information about HZ University<br/>
+_HZ Marketing worker_ - someone who has the rights to manage the information on the website<br/>
+_International agent_ - someone who has the rights to distribute information about HZ University<br/> 
+_User of the website_ - everyone who visits the website<br/>
 
 
-Bogomil: 
 
-1. As an international agent*, I want to download brochure* from the web page, so that I can show it to prospective students for HZ University. 
-GIVEN: The international agent is on the content page 
-WHEN: The international agent clicks the download button 
-THEN: The international agent downloads the content he wants to his computer 
-WHEN: There is an error in downloading 
-THEN: New window is shown that says what is wrong 
+# Initial requirements
+
+### Bogomil: 
+
+#### 1. As an international agent*, I want to download a brochure* from the web page, so that I can show it to prospective students for HZ University.<br/>
+GIVEN: The international agent is on the content page<br/>
+WHEN: The international agent clicks the download button<br/>
+THEN: The international agent downloads the content he wants to his computer<br/>
+WHEN: There is an error in downloading<br/>
+THEN: New window is shown that says what is wrong<br/>
+
+#### 2. As an HZ Marketing worker*, I want to change information in the brochures*, so that I can edit the content on the web page. 
+GIVEN: The HZ Marketing worker is on the content page<br/>
+WHEN: The HZ Marketing worker clicks the edit button<br/>
+THEN: The HZ Marketing worker can edit the content I want to modify<br/> 
+WHEN: The changes are not saved<br/>
+THEN: The old information is shown on the content page<br/>
+
+#### 3. As an HZ Marketing worker*, I want to upload brochures* on the web page, so that I can show new information about the university. 
+GIVEN: The HZ Marketing worker is on the content page<br/>
+WHEN: The HZ Marketing worker clicks the upload button<br/>
+THEN: The HZ Marketing worker uploads new content on the content page<br/> 
+WHEN: There is an error in uploading<br/>
+THEN: New window is shown that says what is wrong<br/> 
 
 
-2. As an HZ Marketing worker*, I want to change information in the brochures*, so that I can edit the content on the web page. 
-GIVEN: The HZ Marketing worker is on the content page 
-WHEN: The HZ Marketing worker clicks the edit button 
-THEN: The HZ Marketing worker can edit the content I want to modify 
-WHEN: The changes are not saved 
-THEN: The old information is shown on the content page 
-
-3. As an HZ Marketing worker*, I want to upload brochures* on the web page, so that I can show new information about the university. 
-GIVEN: The HZ Marketing worker is on the content page 
-WHEN: The HZ Marketing worker clicks the upload button 
-THEN: The HZ Marketing worker uploads new content on the content page 
-WHEN: There is an error in uploading 
-THEN: New window is shown that says what is wrong 
-
- 
-
-Page Break
- 
-
-Axel: 
+### Axel: 
 
 4. As a user of the website*, I want to change the language from English to Dutch(or the other way around), so that to understand the information on the website 
 GIVEN: I am on the website 
@@ -70,8 +68,14 @@ Andrew:
 
 7. As a user of the website*, I want the website to have the color scheme of other HZ websites, so that the website is part of the HZ ecosystem. 
 GIVEN: The user of the website is on the website 
+
 WHEN: The user of the website clicks on an orange button 
+
 THEN: The user of the website is redirected or a file is downloaded 
+
+WHEN: There is incorrect use of the color scheme of the website 
+
+THEN: The user is confused and his/her actions leads to unexpected results 
 
  
 
@@ -111,15 +115,27 @@ THEN: There is an error message saying file not found
 
 11. As an International Agent*, I want the social media, Blog and YouTube video* links to HZ accounts be linked in the website, so that the Agent can visit the page and inform prospective students about them. 
 GIVEN: The International Agent is on the home page of the website 
+
 WHEN: The International Agent search for a social media link 
+
 THEN: The International Agent can be redirected fast and easily 
+
+WHEN: There is an error in the redirection of the website to the HZ website 
+
+THEN: An error message is shown 
 
  
 
 12. As a user of the website*, I want to be able to predict where information is on the website, so that I can find it easily. 
 GIVEN: The user is on the home page 
+
 WHEN: The user wants to go to a page with specific information 
+
 THEN: The user is able to predict where this information is based on the names of the links in the navbar 
+
+WHEN: There is confusion in the naming of the categories in the navbar 
+
+THEN: The user cannot find easily the information that he/she wants 
 
  
 
@@ -130,8 +146,14 @@ Aadya:
 
 13. As a user of the website*, I want to be able to search and filter among the amazing posters the website can offer, so that I can find more relevant posters to my case/liking. 
 GIVEN: The person is looking at all the items 
+
 WHEN: The person has an idea in mind of what actually he/she is looking for 
+
 THEN: The person can easily use the search and filter functions above the ‘gallery’ of items 
+
+WHEN: There is not search and filter functions 
+
+THEN: The user cannot find quickly the information that is relevant in his/her case 
 
  
 
@@ -157,10 +179,15 @@ Page Break
 Jonah: 
 
 16. As a user of the website*, I want to be able to contact the HZ Agencies Department, so I can ask questions about the site and its content. 
-GIVEN: The user is on the website for this information 
-WHEN: The user wants to ask questions to the department, located here at HZ 
-THEN: The user can get the contact information from a distinct tab, which includes the contact 
-information of the agency department 
+GIVEN: The user is on the contact page of the website 
+
+WHEN: The user wants to ask questions to the department located at HZ 
+
+THEN: The user can get the contact information from a distinct tab, which includes the contact information of the agency department 
+
+WHEN: There is wrong information about the contacts 
+
+THEN: The user is disappointed and may not visit the website again 
 
  
 
