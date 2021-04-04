@@ -1,31 +1,31 @@
 # Plan
 Stakeholders:  
 
- 6 Software developers   
+* 6 Software developers: 
 
-brainstorming -> dissatisfiers, satisfier and delighter ✅  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;brainstorming -> dissatisfiers, satisfier and delighter ✅  
 
-International agents   
+* International agents:
 
-questionnaire -> delighters & satisfiers ❌  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;questionnaire -> delighters & satisfiers ❌  
 
-H. Massar (HZ marketing)  
+* H. Massar (HZ marketing): 
 
-Interview -> satisfiers & dissatisfiers ✅  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Interview -> satisfiers & dissatisfiers ✅  
 
-Brainstorming -> dissatisfiers & satisfiers ✅  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Brainstorming -> dissatisfiers & satisfiers ✅  
 
-Prototyping -> satisfiers & dissatisfiers ✅  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prototyping -> satisfiers & dissatisfiers ✅  
 
-Around 5 close acquaintances/relatives  
+* Around 5 close acquaintances/relatives: 
 
-Prototyping -> satisfiers & dissatisfiers ✅  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Prototyping -> satisfiers & dissatisfiers ✅  
 
-Field observation -> dissatisfier, satisfier & delighters ❌  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Field observation -> dissatisfier, satisfier & delighters ❌  
 
-Teachers  
+* Teachers:
 
-Brainstorming->satisfiers, and delighters ✅                                   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Brainstorming->satisfiers, and delighters ✅                                   
 
   
 
