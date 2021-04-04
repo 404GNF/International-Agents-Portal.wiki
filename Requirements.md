@@ -118,8 +118,8 @@ THEN: The user cannot find quickly the information that is relevant in his/her c
 #### 14. As a HZ Marketing employee, I want to keep the login and download history made by the International Agents, so that I can keep track of the downloaded content.  
 GIVEN: The HZ Marketing employee is on the page about keeping track of users’ activity<br/> 
 WHEN: The HZ Marketing employee choose a certain brochure<br/> 
-THEN: Information about this brochure is shown<br/> 
-WHEN: There is an error in the software assigned with keeping track of the activity of users<br/>  
+THEN: Information about this brochure is shown<br/>
+WHEN: There is an error in the software assigned with keeping track of the activity of users<br/>
 THEN: The HZ Marketing employee is informed about the error by message<br/> 
 
 #### 15. As an International Agent*, I want the portal to have a regularly updating news section about the promotion related events and webinars, so that we can login and be aware of them and can inform and encourage the prospective students to attend. 
