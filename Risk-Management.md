@@ -1,1 +1,5 @@
-Here you can find the risk analysis with contingency plans.
+# Main risks
+![3 main risks](mainRisks.png)
+
+# Additional risks
+![4 additional risks](otherRisks.png)
