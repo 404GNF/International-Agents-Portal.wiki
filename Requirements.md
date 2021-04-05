@@ -4,11 +4,6 @@ _HZ Marketing worker_ - someone who has the rights to manage the information on 
 _International agent_ - someone who has the rights to distribute information about HZ University<br/> 
 _User of the website_ - everyone who visits the website<br/>
 
-
-
-# Initial requirements
-
-
 #### 1. As an international agent*, I want to download a brochure* from the web page, so that I can show it to prospective students for HZ University.<br/>
 GIVEN: The international agent is on the content page<br/>
 WHEN: The international agent clicks the download button<br/>
