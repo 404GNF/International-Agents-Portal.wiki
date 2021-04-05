@@ -127,9 +127,9 @@
 ### **Melvin** – Prototyping with close acquaintances/relatives (parents and sister) 
 
 **_Results_**:  
-* _Mother_: My mother indicated that she thought the navbar and content of the site was quite narrow. She would like to see a wider interface that is more weighted towards the center instead of to the left. She also thinks that the photos should be bigger. 
+* _Mother_: Melvin’s mother indicated that the navbar and content of the site was quite narrow. She would like to see a wider interface that is more weighted towards the center instead of to the left. She also thinks that the photos should be bigger. 
 
-* _Father_: My father indicated that he would expect to be able to search for content. He also said that he would want the ‘How to apply?’ link in the navbar inside a dropdown because the other content is also in a dropdown. He would expect a button that changes the site's language as well but from what Andrew gathered in his interview with Hugo we concluded that this would not be a necessary feature. Finally, he said that it should be operable on any device like mobile or tablet and that there should be less white space on the sides of the body of the page.
+* _Father_: Melvin’s father indicated that he would expect to be able to search for content. He also said that he would want the ‘How to apply?’ link in the navbar inside a dropdown because the other content is also in a dropdown. He would expect a button that changes the site's language as well but from what Andrew gathered in his interview with Hugo we concluded that this would not be a necessary feature. Finally, he said that it should be operable on any device like mobile or tablet and that there should be less white space on the sides of the body of the page.
 <br/>
 
 ### **Aadya** -Brainstorming with teachers  
