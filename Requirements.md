@@ -1,8 +1,11 @@
-## Word list: 
+# Word list: 
 _Brochure_ - an informative document containing pictures and information about HZ University<br/>
 _HZ Marketing worker_ - someone who has the rights to manage the information on the website<br/>
 _International agent_ - someone who has the rights to distribute information about HZ University<br/> 
 _User of the website_ - everyone who visits the website<br/>
+
+
+# Validated requirements: 
 
 #### 1. As an international agent*, I want to download a brochure* from the web page, so that I can show it to prospective students for HZ University.<br/>
 GIVEN: The international agent is on the content page<br/>
