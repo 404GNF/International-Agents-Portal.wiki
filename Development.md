@@ -26,7 +26,7 @@ $ composer install
 
 ### 4. Install npm Dependencies
 ```shell script
-$ composer install
+$ npm install
 ```
 
 ### 5. Create a copy of your .env file
