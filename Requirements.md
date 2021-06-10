@@ -117,9 +117,9 @@ WHEN: The files are too large and not compatible<br/>
 THEN: An error message shows up, explaining that the file is not supported or too big, dependent on the situation<br/> 
 
 #### 16. As an HZ marketing worker*, I want to be able easily upload personal stories* to the home page, so that I can show interviews with students at HZ University of Applied Sciences.
-GIVEN: The HZ marketing worker is on the webpage about adding new personal stories in Voyager</br>
-WHEN: The HZ marketing worker fills all necessary fields and clicks on the save button</br>
-THEN: The personal story is added to the home page of the website</br>
-WHEN: One or more of the fields have invalid data</br>
-THEN: An error message is shown describing what is wrong </br>
+GIVEN: The HZ marketing worker is on the webpage about adding new personal stories in Voyager<br/>
+WHEN: The HZ marketing worker fills all necessary fields and clicks on the save button<br/>
+THEN: The personal story is added to the home page of the website<br/>
+WHEN: One or more of the fields have invalid data<br/>
+THEN: An error message is shown describing what is wrong <br/>
 
