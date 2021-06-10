@@ -3,6 +3,7 @@ _Brochure_ - an informative document containing pictures and information about H
 _HZ Marketing worker_ - someone who has the rights to manage the information on the website<br/>
 _International agent_ - someone who has the rights to distribute information about HZ University<br/> 
 _User of the website_ - everyone who visits the website<br/>
+_Personal story_ - interview with a student at HZ University of Applied Science<br/>
 
 
 # Validated requirements: 
