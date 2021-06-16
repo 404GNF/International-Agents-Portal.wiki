@@ -3,7 +3,7 @@
 # International Agents Portal
 PHP Laravel project for HZ University of Applied Sciences international agents. Made by HBO-ICT students.
 
-# Developing
+# Set up the application
 
 This is a Laravel based app. Just follow the normal steps to setup your development environment.
 
@@ -50,6 +50,15 @@ $ php artisan migrate:fresh --seed
 ``` shell script
 $ php artisan storage:link
 ```
+
+## Increase the maximum size of files uploaded
+ * You will need to update `php.ini`. To locate the file on your computer/server, execute `php --ini` in your CLI.
+ * Edit the following properties:
+```shell
+upload_max_filesize (we recommend 500M)
+post_max_size (we recommend 500M)
+```
+ * If you use NGINX, add/edit `client_max_body_size` to your sever configuration.
 
 ## Adminstrator dashboard
  * Route: `{APP_URL}/admin`
