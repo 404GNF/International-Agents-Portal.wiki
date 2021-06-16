@@ -41,12 +41,17 @@ Edit `.env` so that the laravel framework can connect to your mysql database.
 $ php artisan key:generate
 ```
 
-### 7. Migrate the database
+### 7. Migrate & seed the database
 ``` shell script
-$ php artisan migrate
+$ php artisan migrate:fresh --seed
 ```
 
-### 8. Seed the database
+### 8. Create the storage symbolic link
 ``` shell script
-$ php artisan db:seed
+$ php artisan storage:link
 ```
+
+## Adminstrator dashboard
+ * Route: `{APP_URL}/admin`
+ * Default email: `admin@admin.com`
+ * Default password: `admin`
