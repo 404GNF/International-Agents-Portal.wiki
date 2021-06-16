@@ -1,8 +1,5 @@
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
 
-# International Agents Portal
-PHP Laravel project for HZ University of Applied Sciences international agents. Made by HBO-ICT students.
-
 # Set up the application
 
 This is a Laravel based app. Just follow the normal steps to setup your development environment.
