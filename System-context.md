@@ -24,3 +24,4 @@ Below is a diagram describing the context of the system, followed by the use cas
 Furthermore, business processes are also part of the system context. In our case we found only one business process interacting with the system. Below is the IST diagram of this business process.
 
 ![Business plan](BusinessPlan.png)
+![SOLL diagram](SOLL Diagram.png)
