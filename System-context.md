@@ -27,3 +27,5 @@ Furthermore, business processes are also part of the system context. In our case
 
 SOLL Diagram:
 ![SOLL diagram](SOLLDiagram.png)
+Why the solution showed in the SOLL diagram is better compared with the solution presented in the IST diagram?
+Answer: The implementing and usage of Voyager really helps maintaning the content of website by non-IT people. HZ Marketing Department includes people that are not IT specialists, so Voyager is helpful tool for them. In addition, it is possible to create different roles with different rights. In this way, the head of HZ Marketing Department can control the maintaining of the content in the website. Moreover, the resources webpage on the website has filter and search engine. As a result, the user is free to sort the content of the webpage.
