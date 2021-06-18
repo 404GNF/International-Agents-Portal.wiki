@@ -16,7 +16,7 @@ WHEN: There is an error in downloading<br/>
 THEN: New window is shown that says what is wrong<br/>
 
 #### 2. As an HZ Marketing Developer/Administrator*, I want to change information in the brochures*, so that I can edit the content on the web page.
-GIVEN: The HZ Marketing Developer/Administrator is on the content page<br/>
+GIVEN: The HZ Marketing Developer/Administrator is on the resources page in Voyager<br/>
 WHEN: The HZ Marketing Developer/Administrator clicks the edit button<br/> 
 THEN: The HZ Marketing Developer/Administrator can edit the content I want to modify<br/> 
 WHEN: The changes are not saved<br/> 
@@ -38,7 +38,7 @@ THEN: The information is translated to this language (by specific translation so
 WHEN: The information is not translated<br/>
 THEN: New window shows that says it is not possible to change to this language<br/> 
 
-#### 5. As an international agent*, I want to log in as an international agent, so that I have special rights to download brochures*. 
+#### 5. As an international agent*, I want to log in as an international agent, so that I have special rights to download brochures*. <b>(irrelevant)</b>
 GIVEN: The international agent is on the log in page<br/>
 WHEN: The international agent fills his/her email and password<br/>
 THEN: The international agent logged in as an international agent<br/>
@@ -103,7 +103,7 @@ THEN: The document, a date and the administrator information are saved in the da
 WHEN: There is an error in uploading<br/>
 THEN: New window is shown that says what is wrong<br/>
 
-#### 14. As an International Agent*, I want the portal to have a regularly updating news section about the promotion related events and webinars, so that we can login and be aware of them and can inform and encourage the prospective students to attend. 
+#### 14. As an International Agent*, I want the portal to have a regularly updating news section about the promotion related events and webinars, so that we can login and be aware of them and can inform and encourage the prospective students to attend. <b>(irrelevant)</b>
 GIVEN: The International Agent is on the welcome page of the website<br/> 
 WHEN: The International Agent clicks on the news section<br/> 
 THEN: The International Agent can see all news which is up to date<br/> 
