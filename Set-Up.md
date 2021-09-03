@@ -2,7 +2,7 @@
 
 # Commands to run
 
-#### 1. Clone GitHub repo for this project locally 
+### 1. Clone GitHub repo for this project locally 
 ```shell script
 $ git clone https://github.com/404GNF/International-Agents-Portal.git
 ```
